@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isparta Gülleri - 4. Hafta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="../index.html">
+                <i class="bi bi-code-slash me-2 text-primary"></i>Web Tasarımı Temelleri
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Menüyü aç">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">4. Hafta</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#urunler">Ürünler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../projeler.html">Projeler / Ödevler</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="rose-hero d-flex align-items-center text-white">
+        <div class="container text-center">
+            <span class="badge rounded-pill text-bg-light text-danger mb-3 px-3 py-2 shadow-sm">
+                <i class="bi bi-flower1 me-1"></i>4. Hafta • Hasat Dönemi: Mayıs – Haziran
+            </span>
+            <h1 class="display-4 fw-bold mb-3">Isparta Gülleri</h1>
+            <p class="lead mb-4">
+                Güller Şehri'nin kokusu, üretimi ve geleneksel gül ürünleri
+            </p>
+            <div class="d-flex justify-content-center gap-2 flex-wrap">
+                <a href="#urunler" class="btn btn-danger px-4">
+                    <i class="bi bi-arrow-down-circle me-2"></i>Gül Ürünlerini Gör
+                </a>
+                <a href="#islenme" class="btn btn-outline-light px-4">
+                    Üretim Süreci
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <img src="https://images.unsplash.com/photo-1495231916356-a86217efff12?auto=format&fit=crop&w=900&q=85"
+                            alt="Gül bahçesinde pembenin tonlarında güller"
+                            class="img-fluid rounded-4 shadow">
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="fw-bold mb-3">Güller Şehri Isparta</h2>
+                        <p class="text-secondary">
+                            Isparta, Türkiye'nin en önemli gül üretim merkezlerinden biridir. Isparta ile ilçeleri
+                            Keçiborlu, Gölhisar, Eğirdir ve Yalvaç çevresindeki gül bahçelerinde özellikle yağ
+                            gülü yetiştirilmektedir.
+                        </p>
+                        <p class="text-secondary">
+                            Uygun iklim ve toprak koşullarında üretilen güller, ilkbaharda açar. Sabah erken saatlerde
+                            toplanan güller aynı gün işlenir. Böylece çiçeklerin doğal kokusu ve içeriği korunmaya çalışılır.
+                        </p>
+
+                        <div class="row g-3 my-3">
+                            <div class="col-4">
+                                <div class="border rounded-3 bg-white p-3 text-center shadow-sm">
+                                    <div class="fw-bold text-danger fs-5">6+</div>
+                                    <small class="text-muted">Temel Ürün</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="border rounded-3 bg-white p-3 text-center shadow-sm">
+                                    <div class="fw-bold text-danger fs-5">Sabah</div>
+                                    <small class="text-muted">Erken Hasat</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="border rounded-3 bg-white p-3 text-center shadow-sm">
+                                    <div class="fw-bold text-danger fs-5">Aynı Gün</div>
+                                    <small class="text-muted">İşleme Süreci</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="urunler" class="py-5 bg-white">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold">Isparta'da Gül ile Yapılan Ürünler</h2>
+                    <p class="text-muted mb-4">Gül, başta gıda ve kozmetik olmak üzere birçok sektörde değerlendirilmektedir.</p>
+
+                    <div class="btn-group flex-wrap" role="group" aria-label="Ürün kategorileri">
+                        <button type="button" class="btn btn-danger active filter-btn" data-filter="all">Tümü</button>
+                        <button type="button" class="btn btn-outline-danger filter-btn" data-filter="gida">Gıda</button>
+                        <button type="button" class="btn btn-outline-danger filter-btn" data-filter="kozmetik">Kozmetik &amp; Bakım</button>
+                    </div>
+                </div>
+
+                <div class="row g-4 mt-2">
+                    <div class="col-md-6 col-lg-4 product-item" data-category="kozmetik gida">
+                        <div class="card rose-card h-100 shadow-sm">
+                            <img src="gul-suyu.jpg"
+                                class="card-img-top rose-image" alt="Cam şişede gül suyu">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="card-title fw-bold text-danger mb-0">Gül Suyu</h5>
+                                    <span class="badge text-bg-light border text-secondary">Damıtma</span>
+                                </div>
+                                <p class="card-text text-secondary">
+                                    Güllerin su ile damıtılmasıyla elde edilir. Tatlılarda, içeceklerde ve kişisel bakımda
+                                    kullanılır.
+                                </p>
+                                <button type="button" class="btn btn-sm btn-outline-danger mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#urunModal"
+                                    data-title="Gül Suyu"
+                                    data-img="gul-suyu.jpg"
+                                    data-desc="Güllerin su ile damıtılmasıyla elde edilir. Tatlılarda, içeceklerde ve kişisel bakımda kullanılır."
+                                    data-note="Serin ve güneş görmeyen yerde saklanması aromasının korunmasına yardımcı olur.">
+                                    Detay Gör
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 product-item" data-category="kozmetik">
+                        <div class="card rose-card h-100 shadow-sm">
+                            <img src="gul-yagi.jpg"
+                                class="card-img-top rose-image" alt="Gül yağının kullanıldığı güzellik ürünleri">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="card-title fw-bold text-danger mb-0">Gül Yağı</h5>
+                                    <span class="badge text-bg-light border text-secondary">Kozmetik</span>
+                                </div>
+                                <p class="card-text text-secondary">
+                                    Binlerce gül tomurcuğundan elde edilir. Parfüm, krem ve aromaterapi alanlarında
+                                    kullanılır.
+                                </p>
+                                <button type="button" class="btn btn-sm btn-outline-danger mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#urunModal"
+                                    data-title="Gül Yağı"
+                                    data-img="gul-yagi.jpg"
+                                    data-desc="Binlerce gül tomurcuğundan elde edilir. Parfüm, krem ve aromaterapi alanlarında kullanılır."
+                                    data-note="Yüksek yoğunluğu nedeniyle kozmetik ve parfümeri sektöründe çok az miktarlarda değerlendirilir.">
+                                    Detay Gör
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 product-item" data-category="gida">
+                        <div class="card rose-card h-100 shadow-sm">
+                            <img src="gul-receli.jpg"
+                                class="card-img-top rose-image" alt="Gül reçeli ve doğal gül ürünleri">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="card-title fw-bold text-danger mb-0">Gül Reçeli</h5>
+                                    <span class="badge text-bg-light border text-secondary">Gıda</span>
+                                </div>
+                                <p class="card-text text-secondary">
+                                    Gül yaprakları, şeker ve su kullanılarak hazırlanır. Kahvaltılarda veya tatlıların
+                                    yanında tüketilir.
+                                </p>
+                                <button type="button" class="btn btn-sm btn-outline-danger mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#urunModal"
+                                    data-title="Gül Reçeli"
+                                    data-img="gul-receli.jpg"
+                                    data-desc="Gül yaprakları, şeker ve su kullanılarak hazırlanır. Kahvaltılarda veya tatlıların yanında tüketilir."
+                                    data-note="Geleneksel kahvaltı sofralarının yanı sıra pasta ve kurabiye tariflerinde de yer alır.">
+                                    Detay Gör
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 product-item" data-category="gida">
+                        <div class="card rose-card h-100 shadow-sm">
+                            <img src="gul-lokumu.jpg"
+                                class="card-img-top rose-image" alt="Gül lokumu">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="card-title fw-bold text-danger mb-0">Gül Lokumu</h5>
+                                    <span class="badge text-bg-light border text-secondary">Gıda</span>
+                                </div>
+                                <p class="card-text text-secondary">
+                                    Gül aroması ile hazırlanan lokumlar Isparta'nın popüler hediyelik tatlıları arasındadır.
+                                </p>
+                                <button type="button" class="btn btn-sm btn-outline-danger mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#urunModal"
+                                    data-title="Gül Lokumu"
+                                    data-img="gul-lokumu.jpg"
+                                    data-desc="Gül aroması ile hazırlanan lokumlar Isparta'nın popüler hediyelik tatlıları arasındadır."
+                                    data-note="Şehir dışından gelen ziyaretçilerin en çok tercih ettiği yöresel ikramlıklardan biridir.">
+                                    Detay Gör
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 product-item" data-category="kozmetik">
+                        <div class="card rose-card h-100 shadow-sm">
+                            <img src="gul-sabunu.jpg"
+                                class="card-img-top rose-image" alt="Gül sabunu ve kozmetik ürünleri">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="card-title fw-bold text-danger mb-0">Gül Sabunu</h5>
+                                    <span class="badge text-bg-light border text-secondary">Kozmetik</span>
+                                </div>
+                                <p class="card-text text-secondary">
+                                    Gül suyu veya gül özü içeren sabunlar, temizleyici ve kokulandırıcı olarak üretilir.
+                                </p>
+                                <button type="button" class="btn btn-sm btn-outline-danger mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#urunModal"
+                                    data-title="Gül Sabunu"
+                                    data-img="gul-sabunu.jpg"
+                                    data-desc="Gül suyu veya gül özü içeren sabunlar, temizleyici ve kokulandırıcı olarak üretilir."
+                                    data-note="El yapımı ve doğal içerikli seçenekleriyle banyo ve el bakımında kullanılır.">
+                                    Detay Gör
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 product-item" data-category="kozmetik gida">
+                        <div class="card rose-card h-100 shadow-sm">
+                            <img src="kurutulmus-gul-yapraklari.jpg"
+                                class="card-img-top rose-image" alt="Kurutulmuş gül yaprakları">
+                            <div class="card-body d-flex flex-column">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="card-title fw-bold text-danger mb-0">Kurutulmuş Gül Yaprakları</h5>
+                                    <span class="badge text-bg-light border text-secondary">Doğal</span>
+                                </div>
+                                <p class="card-text text-secondary">
+                                    Çay, dekorasyon, kokulu keseler ve hediyelik ürünlerde kullanılmak üzere kurutulur.
+                                </p>
+                                <button type="button" class="btn btn-sm btn-outline-danger mt-auto align-self-start"
+                                    data-bs-toggle="modal" data-bs-target="#urunModal"
+                                    data-title="Kurutulmuş Gül Yaprakları"
+                                    data-img="kurutulmus-gul-yapraklari.jpg"
+                                    data-desc="Çay, dekorasyon, kokulu keseler ve hediyelik ürünlerde kullanılmak üzere kurutulur."
+                                    data-note="Bitki çayı karışımlarında veya sunum süslemelerinde değerlendirilebilir.">
+                                    Detay Gör
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="islenme" class="py-5">
+            <div class="container">
+                <h2 class="fw-bold text-center mb-4">Gül Nasıl İşlenir?</h2>
+                <div class="row g-4 text-center">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-sunrise text-danger fs-1"></i>
+                                <h5 class="fw-bold mt-3">1. Güller Toplanır</h5>
+                                <p class="text-secondary mb-0">
+                                    Güller sabah erken saatlerde tamamen açılmadan hasat edilir.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-droplet text-primary fs-1"></i>
+                                <h5 class="fw-bold mt-3">2. Damıtılır</h5>
+                                <p class="text-secondary mb-0">
+                                    Gülden gül suyu elde edilir; yağın alınması için damıtma işlemi yapılır.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm p-3">
+                            <div class="card-body">
+                                <i class="bi bi-box-seam text-success fs-1"></i>
+                                <h5 class="fw-bold mt-3">3. Ürüne Dönüştürülür</h5>
+                                <p class="text-secondary mb-0">
+                                    Gül suyu, yağ, reçel, lokum, sabun ve kozmetik ürünlerine dönüştürülür.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal fade" id="urunModal" tabindex="-1" aria-labelledby="urunModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold text-danger" id="urunModalLabel">Ürün Detayı</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="" alt="" id="modalImg" class="img-fluid rounded-3 mb-3 w-100 rose-image">
+                    <p id="modalDesc" class="text-secondary mb-2"></p>
+                    <div class="alert alert-light border small mb-0" id="modalNote"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-1">Web Tasarımı Temelleri Dersi • 4. Hafta</p>
+            <small class="text-white-50">Eren Kaya</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.querySelectorAll('.filter-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach((b) => {
+                    b.classList.remove('active', 'btn-danger');
+                    b.classList.add('btn-outline-danger');
+                });
+                btn.classList.add('active', 'btn-danger');
+                btn.classList.remove('btn-outline-danger');
+            });
+        });
+
+        const urunModal = document.getElementById('urunModal');
+        urunModal.addEventListener('show.bs.modal', (event) => {
+            const trigger = event.relatedTarget;
+            const title = trigger.getAttribute('data-title');
+            const img = trigger.getAttribute('data-img');
+            const desc = trigger.getAttribute('data-desc');
+            const note = trigger.getAttribute('data-note');
+
+            urunModal.querySelector('#urunModalLabel').textContent = title;
+            const modalImg = urunModal.querySelector('#modalImg');
+            modalImg.src = img;
+            modalImg.alt = title;
+            urunModal.querySelector('#modalDesc').textContent = desc;
+            urunModal.querySelector('#modalNote').textContent = note;
+        });
+    </script>
+</body>
+
+</html>

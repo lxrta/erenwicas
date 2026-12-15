@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Temelleri ve Seçiciler - 2. Hafta</title>
+
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            background-color: #eef3f7;
+            color: #222222;
+            margin: 25px;
+            line-height: 1.6;
+        }
+
+        #ust-menu {
+            background-color: #ffffff;
+            padding: 10px 15px;
+            border: 1px solid #cfd8dc;
+            margin-bottom: 20px;
+        }
+
+        #sayfa-baslik {
+            color: #1e4d2b;
+            margin-bottom: 5px;
+        }
+
+        .bolum {
+            background-color: #ffffff;
+            border: 1px solid #d5dce0;
+            padding: 16px;
+            margin-bottom: 16px;
+        }
+
+        .not-alani {
+            background-color: #edf7ed;
+            border-left: 4px solid #2e7d32;
+            padding: 10px 14px;
+            margin: 10px 0;
+        }
+
+        .onemli-metin {
+            color: #b71c1c;
+            font-weight: bold;
+        }
+
+        a {
+            color: #1b5e20;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="ust-menu">
+        <a href="../index.html">Ana Sayfa</a>
+    </div>
+
+    <h1 id="sayfa-baslik">CSS Temelleri ve Seçiciler</h1>
+
+    <div class="bolum">
+        <h2>1. CSS Ne İşe Yarar?</h2>
+        <p>
+            <strong>CSS (Cascading Style Sheets)</strong>, HTML ile kurduğumuz sayfa yapısına renk, yazı tipi, boyut ve düzen kazandırmak için kullandığımız stil dilidir. HTML içeriği oluşturur, CSS ise görünümü ayarlar.
+        </p>
+        <div class="not-alani">
+            <strong>Sayfaya CSS Eklemenin 3 Yolu:</strong>
+            <ol>
+                <li><strong>Harici (External) CSS:</strong> Ayrı bir <strong>.css</strong> dosyası açılır ve <strong>link</strong> etiketiyle HTML'e bağlanır. Büyük sitelerde en çok bu kullanılır.</li>
+                <li><strong>Dahili (Internal) CSS:</strong> <strong>head</strong> içine <strong>style</strong> etiketi açılarak yazılır. Bu sayfada bu yöntemi kullandım.</li>
+                <li><strong>Satır İçi (Inline) CSS:</strong> Doğrudan etiketin içine <strong>style="..."</strong> yazılarak sadece o etikete stil verilir.</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="bolum">
+        <h2>2. CSS Kutu Modeli (Box Model)</h2>
+        <p>Tarayıcı her HTML etiketini iç içe geçmiş bir kutu olarak görür. Kutu modeli içten dışa doğru şu 4 katmandan oluşur:</p>
+        <ul>
+            <li><strong>Content (İçerik):</strong> Yazının veya görselin durduğu asıl alan.</li>
+            <li><strong>Padding (İç Boşluk):</strong> İçerik ile kenarlık arasında kalan boşluk.</li>
+            <li><strong>Border (Kenarlık):</strong> Kutunun etrafını saran çerçeve çizgisi.</li>
+            <li><strong>Margin (Dış Boşluk):</strong> Kutunun etrafındaki diğer elemanlarla arasındaki mesafe.</li>
+        </ul>
+    </div>
+
+    <div class="bolum">
+        <h2>3. Temel CSS Seçicileri ve Öncelik Sırası</h2>
+        <p>Hangi HTML etiketine stil vereceğimizi seçicilerle belirleriz:</p>
+        <ul>
+            <li>
+                <strong>Etiket (Element) Seçici:</strong> Doğrudan etiket adı yazılır. <strong>p</strong> ve <strong>h2</strong> bu türe girer ve sayfadaki o etiketin tamamını etkiler.
+            </li>
+            <li style="margin-top: 8px;">
+                <strong>Sınıf (Class) Seçici:</strong> Başına nokta <strong>.</strong> konur. <strong>.bolum</strong> bu seçiciye bir örnektir ve aynı sınıfa sahip birden fazla etikete ortak stil vermek için kullanılır.
+            </li>
+            <li style="margin-top: 8px;">
+                <strong>ID Seçici:</strong> Başına <strong>#</strong> işareti konur. <strong>#sayfa-baslik</strong> bu seçiciye bir örnektir ve sayfada tek bir özel elemanı seçmek için kullanılır.
+            </li>
+            <li style="margin-top: 8px;">
+                <strong>Evrensel (*) ve Grup Seçici:</strong> <strong>*</strong> işareti sayfadaki tüm etiketleri seçer. Birden fazla etikete aynı stili vermek için virgül konur ve <strong>h1, h2 { color: green; }</strong> şeklinde yazılır.
+            </li>
+        </ul>
+        <div class="not-alani">
+            <strong>Ek Bilgi - Öncelik Sırası:</strong> Bir etikete hem etiket, hem class, hem de id ile farklı renk verilirse en baskın olan kazanır: <strong>Inline Style &gt; ID (#) &gt; Class (.) &gt; Etiket</strong>.
+        </div>
+    </div>
+
+    <div class="bolum">
+        <h2>4. CSS'te Sık Kullanılan Renk ve Ölçü Birimleri</h2>
+        <p>Stil yazarken boyut ve renk tanımlamak için farklı birimler kullanılır:</p>
+        <ul>
+            <li><strong>Renk Tanımlama:</strong> İngilizce renk adı, Hex kodu veya RGB şeklinde yazılabilir. <strong>red</strong>, <strong>#1e4d2b</strong> ve <strong>rgb(30, 77, 43)</strong> farklı gösterimlerdir.</li>
+            <li><strong>Ölçü Birimleri:</strong> Sabit boyutlar için <strong>px</strong> piksel, kapsayıcıya göre oranlamak için <strong>%</strong> yüzde kullanılır.</li>
+        </ul>
+    </div>
+
+    <div class="bolum">
+        <h2>5. Seçici Uygulama Örnekleri</h2>
+
+        <h3>A) Etiket Seçici Örneği:</h3>
+        <p>Bu paragraf doğrudan <strong>body</strong> etiketine verdiğim yazı tipi ve renk ayarlarını kullanıyor.</p>
+
+        <h3>B) Class Seçici Örneği:</h3>
+        <p class="onemli-metin">
+            Bu satıra <strong>class="onemli-metin"</strong> verildiği için kırmızı ve kalın görünüyor.
+        </p>
+
+        <h3>C) ID Seçici Örneği:</h3>
+        <p>En üstteki ana başlık <strong>id="sayfa-baslik"</strong> seçicisiyle koyu yeşil renkte biçimlendirildi.</p>
+    </div>
+
+    <div style="margin-top: 25px; color: #333333;">
+        <hr>
+        <p><strong>Eren Kaya - 2. Hafta</strong></p>
+    </div>
+
+</body>
+
+</html>

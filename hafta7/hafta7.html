@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bursa Sofrası - Yöresel Bursa Lezzetleri</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        section {
+            scroll-margin-top: 70px;
+        }
+        .hero-banner {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                        url('bursa-sofrasi.jpg') center/cover no-repeat;
+            min-height: 85vh;
+        }
+        .lezzet-img {
+            height: 220px;
+            object-fit: cover;
+        }
+        .card-menu {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+        .card-menu:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.12) !important;
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#bursaNav">
+
+    <nav id="bursaNav" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-warning fs-3" href="#anasayfa">
+                Bursa Sofrası
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Menüyü Aç">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menuler">Menümüz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hakkimizda">Hakkımızda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#yorumlar">Müşteri Yorumları</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#rezervasyon">Rezervasyon &amp; Sipariş</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="anasayfa" class="hero-banner d-flex align-items-center text-white text-center">
+        <div class="container py-5">
+            <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fs-6 mb-3 fw-bold">Geleneksel Bursa Mutfağı</span>
+            <h1 class="display-3 fw-bold mb-3">Tereyağlı ve Odun Ateşinde Bursa Lezzetleri</h1>
+            <p class="lead mb-4 mx-auto" style="max-width: 750px;">
+                İskender kebabından pideli köfteye, çıtır cantıktan Kemalpaşa tatlısına kadar Bursa'nın köklü lezzetleri sofranızda.
+            </p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="#menuler" class="btn btn-warning btn-lg px-4 fw-bold shadow">
+                    <i class="bi bi-book-half me-2"></i>Menüyü Gör
+                </a>
+                <a href="#rezervasyon" class="btn btn-outline-light btn-lg px-4">
+                    <i class="bi bi-calendar-check me-2"></i>Masa Ayırt
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5 bg-white border-bottom">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-fire fs-1 text-danger mb-3 d-block"></i>
+                        <h4 class="fw-bold">Kızgın Tereyağı &amp; Sos</h4>
+                        <p class="text-secondary">Yöresel usul domates sosu ve tam kıvamında kızdırılmış tereyağı ile servis edilir.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-patch-check-fill fs-1 text-success mb-3 d-block"></i>
+                        <h4 class="fw-bold">Günlük Taze Malzeme</h4>
+                        <p class="text-secondary">Et, pide hamuru, yoğurt ve tatlı malzemeleri günlük olarak özenle hazırlanır.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="bi bi-truck fs-1 text-warning mb-3 d-block"></i>
+                        <h4 class="fw-bold">Sıcak Paket Servis</h4>
+                        <p class="text-secondary">Özel paketleme ile porsiyonların sıcaklığı ve dokusu korunarak ulaştırılır.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menuler" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="text-warning fw-bold text-uppercase">Özenle Hazırlanan</span>
+                <h2 class="display-5 fw-bold">Bursa Menümüz</h2>
+                <p class="text-secondary">Ustalarımızın elinden çıkan yöresel yemek ve tatlı çeşitleri</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="iskender.jpg" class="card-img-top lezzet-img" alt="Bursa İskender">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Bursa İskender</h5>
+                                <span class="badge bg-danger fs-6">420 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                İnce dilimlenmiş döner eti, tereyağlı pide tabanı, özel domates sosu ve süzme yoğurt eşliğinde.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="pideli-kofte.jpg" class="card-img-top lezzet-img" alt="Pideli Köfte">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Bursa Pideli Köfte</h5>
+                                <span class="badge bg-danger fs-6">340 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Izgara köfteler, küp doğranmış pide, domates sosu, tereyağı ve yoğurt ile klasik Bursa tabağı.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="cantik.jpg" class="card-img-top lezzet-img" alt="Bursa Cantık">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Bursa Cantık</h5>
+                                <span class="badge bg-danger fs-6">190 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Yuvarlak açılmış mayalı hamur üzerinde kıymalı iç harçla fırında nar gibi kızaran yöresel pide.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="suthelvasi.jpg" class="card-img-top lezzet-img" alt="Bursa Süt Helvası">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Bursa Süt Helvası</h5>
+                                <span class="badge bg-danger fs-6">140 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Fırında üzeri hafif kızartılmış, sütlü ve yumuşak kıvamlı geleneksel Bursa tatlısı.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="kemalpasa.jpg" class="card-img-top lezzet-img" alt="Kemalpaşa Tatlısı">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Kemalpaşa Tatlısı</h5>
+                                <span class="badge bg-danger fs-6">150 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Şerbetini tam çeken dokusuyla servis edilen, isteğe göre kaymak ile sunulan yöresel tatlı.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-menu h-100 border-0 shadow-sm overflow-hidden">
+                        <img src="kestane-sekeri.jpg" class="card-img-top lezzet-img" alt="Kestane Şekeri">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <h5 class="card-title fw-bold mb-0">Kestane Şekeri</h5>
+                                <span class="badge bg-danger fs-6">175 ₺</span>
+                            </div>
+                            <p class="card-text text-secondary">
+                                Bursa'nın simge lezzetlerinden kestane şekeri; kahve yanında veya hediyelik olarak sunulur.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#rezervasyon" class="btn btn-outline-warning text-dark w-100 fw-semibold">Sipariş Ver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hakkimizda" class="py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <img src="restoran.jpg" class="img-fluid rounded-4 shadow" alt="Bursa Sofrası">
+                </div>
+                <div class="col-lg-6">
+                    <span class="badge bg-danger px-3 py-2 rounded-pill mb-2">Ustalık &amp; Tecrübe</span>
+                    <h2 class="display-6 fw-bold mb-3">Bursa Sofrası Hikayesi</h2>
+                    <p class="text-secondary mb-4">
+                        Bursa'nın köklü yemek kültürünü yaşatmak amacıyla kurulan mekanımızda; İskender, pideli köfte,
+                        cantık ve yöresel tatlılarımızı geleneksel tariflere bağlı kalarak hazırlıyoruz.
+                    </p>
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-award-fill text-warning fs-2 me-3"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-0">Yöresel Tarifler</h6>
+                                    <small class="text-muted">Özgün sunum ve lezzet</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-heart-fill text-danger fs-2 me-3"></i>
+                                <div>
+                                    <h6 class="fw-bold mb-0">Aile &amp; Grup Uygun</h6>
+                                    <small class="text-muted">Rahat oturma düzeni</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="yorumlar" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="display-6 fw-bold mb-5">Misafirlerimizin Yorumları</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div id="yorumCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner bg-white p-5 rounded-4 shadow-sm">
+                            <div class="carousel-item active">
+                                <div class="text-warning mb-3">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="fs-5 fst-italic text-secondary">
+                                    "İskender ve pideli köftesi tam kıvamındaydı, sosun ve tereyağının dengesi çok başarılıydı."
+                                </p>
+                                <h6 class="fw-bold text-dark mt-3 mb-0">Ahmet Yılmaz</h6>
+                                <small class="text-muted">Misafir</small>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="text-warning mb-3">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <p class="fs-5 fst-italic text-secondary">
+                                    "Cantık sıcak geldi, üzerine süt helvası ve Kemalpaşa tatlısı ekleyince güzel bir Bursa akşamı oldu."
+                                </p>
+                                <h6 class="fw-bold text-dark mt-3 mb-0">Selin Kaya</h6>
+                                <small class="text-muted">Misafir</small>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#yorumCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Önceki</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#yorumCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Sonraki</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rezervasyon" class="py-5 bg-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg rounded-4 p-4 p-md-5">
+                        <div class="text-center mb-4">
+                            <h2 class="fw-bold">Masa Ayırtın veya Sipariş Verin</h2>
+                            <p class="text-secondary">Rezervasyon ve sipariş talepleriniz için formu doldurabilirsiniz.</p>
+                        </div>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Adınız Soyadınız</label>
+                                    <input type="text" class="form-control" placeholder="Adınız" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Telefon Numaranız</label>
+                                    <input type="tel" class="form-control" placeholder="05XX XXX XX XX" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Kişi Sayısı</label>
+                                    <select class="form-select">
+                                        <option>1 - 2 Kişi</option>
+                                        <option selected>3 - 5 Kişi</option>
+                                        <option>6 - 10 Kişi</option>
+                                        <option>10+ Kişi (Grup)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-semibold">Tarih &amp; Saat</label>
+                                    <input type="datetime-local" class="form-control" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">Özel İstek / Sipariş Notu</label>
+                                    <textarea class="form-control" rows="3" placeholder="Sos, tereyağı veya masa notunuz..."></textarea>
+                                </div>
+                                <div class="col-12 text-center mt-4">
+                                    <button type="submit" class="btn btn-warning btn-lg px-5 fw-bold shadow">
+                                        <i class="bi bi-send-check me-2"></i>Talebi Gönder
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white-50 py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h4 class="text-warning fw-bold mb-3"><i class="bi bi-fire"></i> Bursa Sofrası</h4>
+                    <p>Bursa'nın yöresel lezzetlerini özenle hazırlayıp misafirlerimize sunuyoruz.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white fw-bold mb-3">Çalışma Saatleri</h5>
+                    <p class="mb-1">Pazartesi - Pazar: 11:00 - 23:00</p>
+                    <p>Paket Servis: 11:30 - 22:30</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white fw-bold mb-3">İletişim &amp; Konum</h5>
+                    <p class="mb-1"><i class="bi bi-geo-alt-fill text-warning me-2"></i> Osmangazi / Bursa</p>
+                    <p class="mb-1"><i class="bi bi-telephone-fill text-warning me-2"></i> (0224) 444 00 XX</p>
+                    <p><i class="bi bi-envelope-fill text-warning me-2"></i> siparis@bursasofrasi.com</p>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center">
+                <small>Eren Kaya - Web Tasarımı Temelleri Dersi</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

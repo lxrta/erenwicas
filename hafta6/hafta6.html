@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AquaPure Pro - Su Arıtma Sistemi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        section {
+            scroll-margin-top: 70px;
+        }
+
+        .slide {
+            height: 70vh;
+            min-height: 380px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-md bg-body-tertiary shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">
+                <i class="bi bi-droplet-half me-1"></i> AquaPure Pro
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Menüyü aç">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Ana Sayfa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ozellikler">Özellikler</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#fiyatlar">Fiyatlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#karsilastirma">Karşılaştırma</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sss">Sık Sorulanlar</a></li>
+                </ul>
+                <button class="btn btn-warning fw-semibold" type="button" data-bs-toggle="modal"
+                    data-bs-target="#siparisModal">
+                    <i class="bi bi-cart3 me-1"></i> Sipariş Ver
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="slider" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#slider" data-bs-slide-to="0" class="active" aria-current="true"
+                aria-label="Slayt 1"></button>
+            <button type="button" data-bs-target="#slider" data-bs-slide-to="1" aria-label="Slayt 2"></button>
+            <button type="button" data-bs-target="#slider" data-bs-slide-to="2" aria-label="Slayt 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="slide bg-primary d-flex align-items-center justify-content-center text-white">
+                    <i class="bi bi-droplet-fill" style="font-size: 8rem; opacity: 0.25;"></i>
+                </div>
+                <div class="carousel-caption pb-5">
+                    <h2 class="display-4 fw-bold">AquaPure Pro</h2>
+                    <p class="lead">Çok Aşamalı Ters Osmoz ve Mineral Denge Teknolojisi.</p>
+                    <a class="btn btn-warning btn-lg px-4" href="#fiyatlar">Paketleri İncele</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="slide bg-dark d-flex align-items-center justify-content-center text-white">
+                    <i class="bi bi-funnel" style="font-size: 8rem; opacity: 0.25;"></i>
+                </div>
+                <div class="carousel-caption pb-5">
+                    <h2 class="display-4 fw-bold">7 Aşamalı Temiz İçme Suyu</h2>
+                    <p class="lead">Tortu, klor, koku ve çözünmüş maddelere karşı etkili filtreleme.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="slide bg-secondary d-flex align-items-center justify-content-center text-white">
+                    <i class="bi bi-box-seam" style="font-size: 8rem; opacity: 0.25;"></i>
+                </div>
+                <div class="carousel-caption pb-5">
+                    <h2 class="display-4 fw-bold">Tezgah Altı Kompakt Tasarım</h2>
+                    <p class="lead">Mutfakta yer kaplamayan sessiz ve düzenli kurulum.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#slider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Önceki</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#slider" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Sonraki</span>
+        </button>
+    </div>
+
+    <section id="ozellikler" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Sistem Özellikleri</h2>
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 text-center">
+                <div class="col">
+                    <i class="bi bi-funnel-fill fs-1 text-primary"></i>
+                    <h3 class="h5 mt-3 fw-bold">7 Aşamalı Filtre</h3>
+                    <p class="text-body-secondary">Ön tortu, aktif karbon, membran ve son karbon aşamaları.</p>
+                </div>
+                <div class="col">
+                    <i class="bi bi-stars fs-1 text-primary"></i>
+                    <h3 class="h5 mt-3 fw-bold">Mineral Denge</h3>
+                    <p class="text-body-secondary">İçim kalitesini destekleyen dengeli mineral takviyesi.</p>
+                </div>
+                <div class="col">
+                    <i class="bi bi-bucket-fill fs-1 text-primary"></i>
+                    <h3 class="h5 mt-3 fw-bold">12 Litre Tank</h3>
+                    <p class="text-body-secondary">Günlük mutfak ve içme suyu ihtiyacına uygun depolama.</p>
+                </div>
+                <div class="col">
+                    <i class="bi bi-wrench-adjustable fs-1 text-primary"></i>
+                    <h3 class="h5 mt-3 fw-bold">Kolay Filtre Değişimi</h3>
+                    <p class="text-body-secondary">Pratik bağlantı yapısı ile hızlı bakım ve filtre yenileme.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fiyatlar" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Paket ve Fiyat Seçenekleri</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-white py-3 text-center border-0">
+                            <h3 class="h4 my-0 fw-bold">Lite</h3>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title pricing-card-title display-6 fw-bold">6.499 ₺</h4>
+                            <p class="text-muted">Küçük haneler için temel çözüm</p>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li class="py-1">5 Aşamalı Filtreleme</li>
+                                <li class="py-1">8 Litre Basınçlı Tank</li>
+                                <li class="py-1">Standart Krom Musluk</li>
+                                <li class="py-1 text-muted"><del>Mineral Denge Filtresi</del></li>
+                            </ul>
+                            <button type="button" class="w-100 btn btn-outline-primary" data-bs-toggle="modal"
+                                data-bs-target="#siparisModal">Satın Al</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-primary border-2">
+                        <div class="card-header bg-primary text-white py-3 text-center">
+                            <span class="badge bg-warning text-dark mb-1">En Popüler</span>
+                            <h3 class="h4 my-0 fw-bold">Standart</h3>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title pricing-card-title display-6 fw-bold text-primary">8.999 ₺</h4>
+                            <p class="text-muted">Aile kullanımı için dengeli paket</p>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li class="py-1">6 Aşamalı Ters Osmoz</li>
+                                <li class="py-1">10 Litre Tank Kapasitesi</li>
+                                <li class="py-1">Mineral Denge Filtresi</li>
+                                <li class="py-1">Ücretsiz Montaj Desteği</li>
+                            </ul>
+                            <button type="button" class="w-100 btn btn-primary" data-bs-toggle="modal"
+                                data-bs-target="#siparisModal">Satın Al</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-white py-3 text-center border-0">
+                            <h3 class="h4 my-0 fw-bold">Pro Edition</h3>
+                        </div>
+                        <div class="card-body text-center">
+                            <h4 class="card-title pricing-card-title display-6 fw-bold">11.499 ₺</h4>
+                            <p class="text-muted">Yüksek kapasite ve tam donanım</p>
+                            <ul class="list-unstyled mt-3 mb-4">
+                                <li class="py-1">7 Aşamalı Tam Filtreleme</li>
+                                <li class="py-1">12 Litre Tank Kapasitesi</li>
+                                <li class="py-1">Alkali &amp; Mineral Filtre</li>
+                                <li class="py-1">İlk Yıl Filtre Bakım Seti</li>
+                            </ul>
+                            <button type="button" class="w-100 btn btn-outline-primary" data-bs-toggle="modal"
+                                data-bs-target="#siparisModal">Satın Al</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="karsilastirma" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Model Karşılaştırması</h2>
+            <div class="table-responsive">
+                <table class="table text-center table-striped align-middle">
+                    <thead>
+                        <tr>
+                            <th style="width: 34%;" class="text-start">Özellik</th>
+                            <th style="width: 22%;">Lite</th>
+                            <th style="width: 22%;">Standart</th>
+                            <th style="width: 22%;">Pro Edition</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="text-start">Ters Osmoz Membran</th>
+                            <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-start">Mineral Denge Aşaması</th>
+                            <td><i class="bi bi-x-circle text-danger"></i></td>
+                            <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                            <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-start">Alkali Filtre Desteği</th>
+                            <td><i class="bi bi-x-circle text-danger"></i></td>
+                            <td><i class="bi bi-x-circle text-danger"></i></td>
+                            <td><i class="bi bi-check-circle-fill text-success"></i></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-start">Filtre Aşama Sayısı</th>
+                            <td>5 Aşama</td>
+                            <td>6 Aşama</td>
+                            <td>7 Aşama</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-start">Tank Kapasitesi</th>
+                            <td>8 Litre</td>
+                            <td>10 Litre</td>
+                            <td>12 Litre</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="sss" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Sık Sorulan Sorular</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="sorular">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#s1" aria-expanded="true" aria-controls="s1">
+                                    Cihaz tezgah altına kolayca sığar mı?
+                                </button>
+                            </h3>
+                            <div id="s1" class="accordion-collapse collapse show" data-bs-parent="#sorular">
+                                <div class="accordion-body">
+                                    Evet, kompakt gövdesi ve tank yapısı standart mutfak tezgah altlarına rahatlıkla
+                                    yerleşecek şekilde tasarlanmıştır.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#s2" aria-expanded="false" aria-controls="s2">
+                                    Filtreler ne sıklıkla değiştirilmelidir?
+                                </button>
+                            </h3>
+                            <div id="s2" class="accordion-collapse collapse" data-bs-parent="#sorular">
+                                <div class="accordion-body">
+                                    Kullanım yoğunluğuna ve şebeke suyunun durumuna bağlı olarak ön filtreler genellikle
+                                    6–12 ayda bir, membran filtre ise 18–24 ayda bir yenilenir.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#s3" aria-expanded="false" aria-controls="s3">
+                                    Garanti süresi ve paket içeriği nedir?
+                                </button>
+                            </h3>
+                            <div id="s3" class="accordion-collapse collapse" data-bs-parent="#sorular">
+                                <div class="accordion-body">
+                                    Sistem 2 yıl garantilidir. Paket içeriğinde ana filtre ünitesi, su tankı, musluk,
+                                    bağlantı hortumları ve montaj aparatları yer alır.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="siparisModal" tabindex="-1" aria-labelledby="siparisBaslik" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5 fw-bold" id="siparisBaslik">AquaPure Pro Sipariş Formu</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Kapat"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="siparisForm">
+                        <div class="mb-3">
+                            <label for="sAd" class="form-label">Ad Soyad</label>
+                            <input type="text" class="form-control" id="sAd" placeholder="Adınız Soyadınız" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="sEposta" class="form-label">E-posta</label>
+                            <input type="email" class="form-control" id="sEposta" placeholder="adiniz@example.com"
+                                required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="sPaket" class="form-label">Model / Paket</label>
+                            <select class="form-select" id="sPaket">
+                                <option>Lite (6.499 ₺)</option>
+                                <option selected>Standart (8.999 ₺)</option>
+                                <option>Pro Edition (11.499 ₺)</option>
+                            </select>
+                        </div>
+                        <div class="input-group mb-2">
+                            <span class="input-group-text">Adet</span>
+                            <input type="number" class="form-control" id="sAdet" value="1" min="1" max="5">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Vazgeç</button>
+                    <button type="submit" form="siparisForm" class="btn btn-primary">Siparişi Tamamla</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white-50 py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h3 class="h5 text-white fw-bold"><i class="bi bi-droplet-half me-1"></i> AquaPure Pro</h3>
+                    <p>Web Tasarımı Temelleri dersi Bootstrap ürün tanıtım sayfası ödev uygulaması.</p>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="h5 text-white fw-bold">Hızlı Bağlantılar</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="#ozellikler" class="link-light link-underline-opacity-0">Özellikler</a></li>
+                        <li><a href="#fiyatlar" class="link-light link-underline-opacity-0">Fiyatlar</a></li>
+                        <li><a href="#karsilastirma" class="link-light link-underline-opacity-0">Karşılaştırma</a></li>
+                        <li><a href="#sss" class="link-light link-underline-opacity-0">Sık Sorulanlar</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="h5 text-white fw-bold">İletişim &amp; Geliştirici</h3>
+                    <p class="mb-1"><i class="bi bi-person-fill me-1"></i> Eren Kaya</p>
+                    <p><i class="bi bi-envelope-fill me-1"></i> erenwicas@info.com</p>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <p class="text-center mb-0"><small>Eren Kaya - Web Tasarımı Temelleri Dersi</small></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

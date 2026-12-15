@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WİCASDEV | Web Geliştirme Portföyü</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <canvas id="code-rain"></canvas>
+
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">WİCAS<span>DEV</span>.</a>
+            <div class="nav-links">
+                <a href="#projeler">Projeler</a>
+                <a href="#hakkinda">Hakkında</a>
+                <a href="#iletisim" class="btn-nav">İletişime Geç</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="badge">
+                <span class="dot"></span> 2026 Web Tasarım &amp; Programlama Arşivi
+            </div>
+            <h1>Kodla, Tasarla, <br><span class="gradient-text">Yayınla.</span></h1>
+            <p>Dönem boyunca her hafta sıfırdan geliştirdiğim modern web arayüzleri, algoritmik çözümler ve interaktif projelerin tek çatı altında toplandığı vitrin.</p>
+            <div class="hero-buttons">
+                <a href="#projeler" class="btn-primary">
+                    Projeleri İncele <i class="ri-arrow-down-line"></i>
+                </a>
+                <a href="https://github.com/lxrta" target="_blank" class="btn-secondary">
+                    <i class="ri-github-fill"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="projeler" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Haftalık Projeler</h2>
+                    <p>Hafta hafta gelişim sürecim ve yayındaki çalışmalarım.</p>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">
+                        <i class="ri-apps-2-line"></i>
+                        <span>Tümü</span>
+                        <span class="filter-count" id="count-all">9</span>
+                    </button>
+                    <button class="filter-btn" data-filter="html-css">
+                        <i class="ri-html5-fill"></i>
+                        <span>HTML &amp; CSS</span>
+                        <span class="filter-count" id="count-html">3</span>
+                    </button>
+                    <button class="filter-btn" data-filter="bootstrap">
+                        <i class="ri-bootstrap-fill"></i>
+                        <span>Bootstrap</span>
+                        <span class="filter-count" id="count-bootstrap">6</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- 1. HTML ETİKETLERİ -->
+                <article class="project-card" data-category="html-css">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">01</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">hafta1/html-etiketleri</span>
+                        </div>
+                        <div class="browser-preview preview-1">
+                            <div class="preview-icon-box">
+                                <i class="ri-html5-line"></i>
+                                <span>Saf HTML5 Etiketleri</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 01</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>HTML Etiketleri</h3>
+                            <p>Hiçbir CSS stili içermeyen, tamamen saf HTML etiketleriyle hazırlanmış kapsamlı konu anlatımı ve örnekler.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-dom">Semantik Etiketler</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta1/hafta1.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="HTML Etiketleri"
+                                data-week="HAFTA 01"
+                                data-desc="Hiçbir CSS stili içermeyen, tamamen saf HTML etiketleriyle hazırlanmış kapsamlı konu anlatımı ve örnekler."
+                                data-link="hafta1/hafta1.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. CSS VE CSS SEÇİCİLERİ -->
+                <article class="project-card" data-category="html-css">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">02</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">hafta2/css-secicileri</span>
+                        </div>
+                        <div class="browser-preview preview-2">
+                            <div class="preview-icon-box">
+                                <i class="ri-css3-line"></i>
+                                <span>Seçiciler &amp; Box Model</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 02</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>CSS ve CSS Seçicileri</h3>
+                            <p>Element, Class ve ID seçicileri, CSS ekleme yolları ve kutu modelini (Box Model) anlatan temel CSS uygulaması.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-css">CSS3</span>
+                                <span class="tag-resp">Box Model</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta2/hafta2.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="CSS ve CSS Seçicileri"
+                                data-week="HAFTA 02"
+                                data-desc="Element, Class ve ID seçicileri, CSS ekleme yolları ve kutu modelini (Box Model) anlatan temel CSS uygulaması."
+                                data-link="hafta2/hafta2.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. KEDİ SİTESİ -->
+                <article class="project-card" data-category="html-css">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">03</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">hafta3/kedi-sitesi</span>
+                        </div>
+                        <div class="browser-preview preview-3">
+                            <div class="preview-icon-box">
+                                <i class="ri-gallery-line"></i>
+                                <span>Çok Sayfalı Tasarım</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 03</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Kedi Sitesi</h3>
+                            <p>Kediler ve İnsanlar konulu; resim galerisi, türler, bilimsel araştırmalar ve hakkında sayfalarından oluşan çok sayfalı web tasarımı.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-css">CSS3</span>
+                                <span class="tag-storage">Çok Sayfa</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta3/hafta3.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="Kedi Sitesi"
+                                data-week="HAFTA 03"
+                                data-desc="Kediler ve İnsanlar konulu; resim galerisi, türler, bilimsel araştırmalar ve hakkında sayfalarından oluşan çok sayfalı web tasarımı."
+                                data-link="hafta3/hafta3.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. BOOTSTRAP PORTFOLYO -->
+                <article class="project-card" data-category="bootstrap">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">04</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">hafta5/bootstrap-portfolyo</span>
+                        </div>
+                        <div class="browser-preview preview-1">
+                            <div class="preview-icon-box">
+                                <i class="ri-user-3-line"></i>
+                                <span>Bootstrap Portfolyo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 04</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Bootstrap Portfolyo</h3>
+                            <p>Scrollspy navigasyon, yetenek çubukları, duyarlı proje grid alanı ve modern iletişim formu barındıran tek sayfa portfolyo.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-css">Bootstrap 5</span>
+                                <span class="tag-resp">ScrollSpy</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta5/hafta5.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="Bootstrap Portfolyo"
+                                data-week="HAFTA 04"
+                                data-desc="Scrollspy navigasyon, yetenek çubukları, duyarlı proje grid alanı ve modern iletişim formu barındıran tek sayfa portfolyo."
+                                data-link="hafta5/hafta5.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. BOOTSTRAP ÜRÜN TANITIMI -->
+                <article class="project-card" data-category="bootstrap">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">05</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">urun-tanitim</span>
+                        </div>
+                        <div class="browser-preview preview-2">
+                            <div class="preview-icon-box">
+                                <i class="ri-drop-line"></i>
+                                <span>Su Arıtma Tanıtımı</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 05</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Bootstrap Ürün Tanıtımı</h3>
+                            <p>Carousel slayt gösterisi, fiyatlandırma tabloları, ürün karşılaştırması, accordion SSS ve modal sipariş formu içeren ürün sayfası.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-css">Bootstrap 5</span>
+                                <span class="tag-dom">Modal &amp; Accordion</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta6/hafta6.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="Bootstrap Ürün Tanıtımı"
+                                data-week="HAFTA 05"
+                                data-desc="Carousel slayt gösterisi, fiyatlandırma tabloları, ürün karşılaştırması, accordion SSS ve modal sipariş formu içeren ürün sayfası."
+                                data-link="hafta6/hafta6.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. BOOTSTRAP WEB SİTESİ (BURSA SOFRASI) -->
+                <article class="project-card" data-category="bootstrap">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">06</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">bursa-sofrasi</span>
+                        </div>
+                        <div class="browser-preview preview-3">
+                            <div class="preview-icon-box">
+                                <i class="ri-restaurant-2-line"></i>
+                                <span>Bursa Sofrası</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 06</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Bootstrap Web Sitesi</h3>
+                            <p>Bursa Sofrası restoran tanıtımı, yöresel menü kartları, rezervasyon formu ve müşteri yorumları içeren çok bölümlü web sayfası.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-css">Bootstrap 5</span>
+                                <span class="tag-resp">Menü &amp; Form</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta7/hafta7.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="Bootstrap Web Sitesi"
+                                data-week="HAFTA 06"
+                                data-desc="Bursa Sofrası restoran tanıtımı, yöresel menü kartları, rezervasyon formu ve müşteri yorumları içeren çok bölümlü web sayfası."
+                                data-link="hafta7/hafta7.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. ISPARTA GÜLLERİ -->
+                <article class="project-card" data-category="bootstrap">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">07</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">İsparta Gülleri</span>
+                        </div>
+                        <div class="browser-preview preview-1">
+                            <div class="preview-icon-box">
+                                <i class="ri-flower-line"></i>
+                                <span>Isparta Gülleri</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 07</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Isparta Gülleri</h3>
+                            <p>Gül üretimiyle ünlü Isparta'yı, gül bahçelerini ve gül suyundan gül yağına kadar yapılan ürünleri Bootstrap ile anlatan ödev.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-css">Bootstrap 5</span>
+                                <span class="tag-resp">Responsive</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta4/hafta4.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="Isparta Gülleri"
+                                data-week="HAFTA 07"
+                                data-desc="Gül üretimiyle ünlü Isparta'yı, gül bahçelerini ve gül suyundan gül yağına kadar yapılan ürünleri Bootstrap ile anlatan ödev."
+                                data-link="hafta4/hafta4.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. RESPONSİVE TASARIM BOOTSTRAP'SIZ -->
+                <article class="project-card" data-category="bootstrap">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">08</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">responsive-tasarim-bootstrapsiz</span>
+                        </div>
+                        <div class="browser-preview preview-2">
+                            <div class="preview-icon-box">
+                                <i class="ri-smartphone-line"></i>
+                                <span>Saf CSS Duyarlı Düzen</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 08</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Responsive Tasarım Bootstrap'sız</h3>
+                            <p>Farklı ekran boyutlarına uyum sağlayan, mobil ve masaüstü cihazlarda düzgün görünen duyarlı web tasarım uygulaması.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-css">CSS Grid</span>
+                                <span class="tag-resp">Media Query</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta8/hafta8.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="Responsive Tasarım Bootstrap'sız"
+                                data-week="HAFTA 08"
+                                data-desc="Farklı ekran boyutlarına uyum sağlayan, mobil ve masaüstü cihazlarda düzgün görünen duyarlı web tasarım uygulaması."
+                                data-link="hafta8/hafta8.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. BOOTSTRAP'Lİ RESPONSİVE TASARIM -->
+                <article class="project-card" data-category="bootstrap">
+                    <div class="card-spotlight"></div>
+                    <span class="bg-week-num">09</span>
+
+                    <div class="browser-mockup">
+                        <div class="browser-header">
+                            <div class="browser-dots">
+                                <span class="b-dot red"></span>
+                                <span class="b-dot yellow"></span>
+                                <span class="b-dot green"></span>
+                            </div>
+                            <span class="browser-url">responsive-tasarim-bootstrapli</span>
+                        </div>
+                        <div class="browser-preview preview-3">
+                            <div class="preview-icon-box">
+                                <i class="ri-layout-grid-line"></i>
+                                <span>Bootstrap Duyarlı Düzen</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <div class="card-top">
+                            <span class="week-tag">HAFTA 09</span>
+                            <span class="status-dot" title="Yayında"></span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Bootstrap'li Responsive Tasarım</h3>
+                            <p>Bootstrap bileşenleri ve ızgara sistemi kullanılarak farklı ekran boyutlarına uyum sağlayan duyarlı web tasarım uygulaması.</p>
+                            <div class="tech-stack">
+                                <span class="tag-html">HTML5</span>
+                                <span class="tag-css">Bootstrap 5</span>
+                                <span class="tag-resp">Grid Sistemi</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="hafta9/hafta9.html" target="_blank" class="project-link">
+                                Siteye Git <i class="ri-external-link-line"></i>
+                            </a>
+                            <button type="button" class="preview-btn"
+                                data-title="Bootstrap'li Responsive Tasarım"
+                                data-week="HAFTA 09"
+                                data-desc="Bootstrap bileşenleri ve ızgara sistemi kullanılarak farklı ekran boyutlarına uyum sağlayan duyarlı web tasarım uygulaması."
+                                data-link="hafta9/hafta9.html"
+                                title="Hızlı Önizleme">
+                                <i class="ri-eye-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HAKKINDA & ŞARKI ÇALAR BÖLÜMÜ -->
+    <section id="hakkinda" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Hakkında</h2>
+                    <p>Geliştirici profili ve çalışma sırasında dinlenen parça.</p>
+                </div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-profile">
+                        <img src="profil.png" alt="Eren Kaya Profil Fotoğrafı" class="profile-avatar">
+                        <div>
+                            <span class="week-tag">GELİŞTİRİCİ</span>
+                            <h3>erenwicas</h3>
+                            <p class="profile-role">Web Tasarımı &amp; Arayüz Geliştirme</p>
+                        </div>
+                    </div>
+                    <p class="about-bio">
+                        HTML5, CSS3, Bootstrap ve JavaScript ile modern, duyarlı ve kullanıcı dostu web arayüzleri geliştiren bir geliştiriciyim. Dönem boyunca hazırladığım tüm çalışmaları bu portföy altında topluyorum.
+                    </p>
+                    <div class="tech-stack about-tags">
+                        <span class="tag-html">HTML5</span>
+                        <span class="tag-css">CSS3 &amp; Bootstrap</span>
+                        <span class="tag-js">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="music-card" id="music-player-card">
+                    <div class="music-top">
+                        <img src="kapak.jpg" alt="Şarkı Kapağı" class="music-cover" id="music-cover">
+                        <div class="music-meta">
+                            <span class="music-status" id="music-status">Hakkında bölümüne inince hazır</span>
+                            <h3 id="music-title">Umursamıyorum</h3>
+                            <p id="music-artist"> Mixed • wicas</p>
+                        </div>
+                        <button type="button" id="music-toggle-btn" class="music-play-btn" aria-label="Şarkıyı Oynat veya Durdur">
+                            <i class="ri-play-fill" id="music-play-icon"></i>
+                        </button>
+                    </div>
+                    <audio id="about-audio" src="sarki.mp3" preload="metadata"></audio>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İLETİŞİME GEÇ BÖLÜMÜ -->
+    <section id="iletisim" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>İletişime Geç</h2>
+                    <p>Projeler, geri bildirimler veya iş birlikleri için mesaj bırakabilirsin.</p>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <h3>Doğrudan İletişim</h3>
+                    <p>Soruların veya önerilerin için doğrudan e-posta gönderebilir ya da yan taraftaki formu kullanabilirsin.</p>
+                    <div class="contact-item">
+                        <i class="ri-user-smile-line"></i>
+                        <span>Eren Kaya (erenwicas)</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-mail-send-line"></i>
+                        <span>erenwicas@info.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-map-pin-2-line"></i>
+                        <span>Bursa, Türkiye</span>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form-card">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-name">Ad Soyad</label>
+                            <input type="text" id="contact-name" placeholder="Adın Soyadın" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">E-posta</label>
+                            <input type="email" id="contact-email" placeholder="ornek@mail.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Konu</label>
+                        <input type="text" id="contact-subject" placeholder="Mesaj konusu" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Mesajın</label>
+                        <textarea id="contact-message" rows="4" placeholder="Mesajını buraya yaz..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary contact-submit">
+                        Mesaj Gönder <i class="ri-send-plane-2-line"></i>
+                    </button>
+                    <p id="contact-feedback" class="contact-feedback" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div id="preview-modal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-header">
+                <span id="modal-week" class="week-tag">HAFTA 01</span>
+                <button type="button" id="close-modal" class="modal-close"><i class="ri-close-line"></i></button>
+            </div>
+            <h3 id="modal-title">Proje Başlığı</h3>
+            <p id="modal-desc">Proje açıklaması buraya gelecek.</p>
+            <div class="modal-iframe-wrap">
+                <iframe id="modal-iframe" src="" frameborder="0"></iframe>
+            </div>
+            <div class="modal-actions">
+                <a id="modal-ext-link" href="#" target="_blank" class="btn-primary">
+                    Tam Ekran Aç <i class="ri-external-link-line"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <a href="#" class="logo">WİCAS<span>DEV</span>.</a>
+                <p>Web Programlama Dersi Dönem Sonu Ana Proje Vitrini.</p>
+            </div>
+            <div class="footer-right">
+                <p>© 2026 Tüm Hakları Saklıdır. Tasarım &amp; Kodlama:<strong>erenwicas</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

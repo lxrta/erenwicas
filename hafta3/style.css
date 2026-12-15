@@ -1,0 +1,147 @@
+body {
+  background-color: #f5f5dc; /* krem rengi */
+  font-size: 18px;
+}
+
+/* Kayan görseller */
+.kayan-gorsel {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.kayan-gorsel-icerik {
+  display: inline-flex;
+  animation: kayan 12s linear infinite;
+}
+
+.kayan-gorsel-icerik img {
+  flex-shrink: 0;
+  margin-right: 12px;
+  border-radius: 22px;
+}
+
+@keyframes kayan {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #cc1f1a;
+}
+
+nav {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 20px auto;
+  padding: 12px 28px;
+  background-color: #e6ddc3;
+  border: 3px solid #8B4513;
+  border-radius: 30px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+
+nav.turler {
+  background-color: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+}
+
+nav a.sayfalar {
+  font-size: 1em;
+}
+
+nav.turler .sayfalar {
+  display: inline-block;
+  padding: 8px 18px;
+  margin: 5px;
+  background-color: #f5f5dc;
+  border: 2px solid #8B4513;
+  border-radius: 15px;
+  text-decoration: none;
+}
+
+a.sayfalar[href="#baslangic"] {
+  display: inline-block;
+  padding: 8px 18px;
+  margin: 10px 0;
+  background-color: #f5f5dc;
+  border: 2px solid #8B4513;
+  border-radius: 15px;
+  text-decoration: none;
+}
+
+.iki-kolon {
+  display: flex;
+  gap: 22px;
+  align-items: stretch;
+  margin: 22px 0;
+}
+
+.icerik-sol,
+.icerik-sag {
+  flex: 1;
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: #e6ddc3;
+  border: 3px solid #8B4513;
+  border-radius: 20px;
+}
+
+.icerik-sol {
+  flex: 0 0 38%;
+}
+
+.alt-kutu {
+  box-sizing: border-box;
+  margin: 28px 0 20px;
+  padding: 20px;
+  background-color: #e6ddc3;
+  border: 3px solid #8B4513;
+  border-radius: 20px;
+}
+
+nav > a.sayfalar {
+  display: inline-block;
+  padding: 8px 18px;
+  margin: 5px;
+  background-color: #f5f5dc;
+  border: 2px solid #8B4513;
+  border-radius: 15px;
+  text-decoration: none;
+}
+
+.sayfalar:hover {
+  transform: scale(1.12);
+  display: inline-block;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Ana Sayfaya Geri Dön Butonu */
+a.sayfalar.geri-don-btn {
+  background-color: #8B4513;
+  color: #ffffff;
+  border-color: #5c2d0c;
+  font-weight: bold;
+}
